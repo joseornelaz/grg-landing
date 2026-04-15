@@ -46,7 +46,6 @@ const slides: Slide[] = [
         type: 'contained',
         text: 'IMPULSA TU CARRERA AHORA',
         action: () => {},
-        width: 399
       }
     ],
     subtext: 'Damos la bienvenida a la nueva Universidad GRG, una plataforma virtual de clase mundial diseñada para transformar el potencial de nuestra gente. No solo somos una institución; somos el motor de innovación y excelencia que impulsa el talento de Grupo Restaurantero Gigante hacia nuevos horizontes.'
@@ -75,7 +74,6 @@ const slides: Slide[] = [
         type: 'contained',
         text: 'AGREGAR A MI CALENDARIO',
         action: () => {},
-        width: 375
       }
     ]
   },

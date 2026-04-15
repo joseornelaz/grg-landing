@@ -93,7 +93,6 @@ export const SlideMainContent: React.FC<Slide> = (props) => {
         {
           props.buttons.map((item, index) => {
             const isOutlined = item.type === 'outlined';
-            const width = item.width ?? 'auto';
 
             return (
               <Button
@@ -107,7 +106,7 @@ export const SlideMainContent: React.FC<Slide> = (props) => {
                   px: 3,
                   py: 1.2,
                   borderRadius: '4px',
-                  width,
+                  width: item.width ? `${item.width}px` : 'fit-content',
                   height: '74px',
                   ...(isOutlined ? {
                     color: '#fff',
