@@ -31,5 +31,5 @@
       "@components": ["./src/components/index.tsx"]
     }
   },
-  "include": ["src"]
+  "include": ["src", "vite-env.d.ts"]
 }
