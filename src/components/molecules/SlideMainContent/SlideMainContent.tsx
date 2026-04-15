@@ -1,17 +1,22 @@
-import { ButtonBase, useTheme } from "@mui/material";
+import { useTheme } from "@mui/material";
 import Box from "@mui/material/Box";
 import { LogoBlanco, PlayCircle } from "../../../assets/svg";
 import Typography from "@mui/material/Typography";
 import Button from "@mui/material/Button";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 interface Slide {
   eyebrow: string;
-  titleParts: string;
+  title: string;
   video?: string;
   image?: string;
   delay: number;
-  buttons: [{type: 'outlined' | 'contained', text: string, action: () => void, width?: number }];
+  buttons: {
+    type: 'outlined' | 'contained';
+    text: string;
+    action: () => void;
+    width?: number;
+  }[];
   subtext?: string;
 }
 
@@ -23,8 +28,8 @@ export const SlideMainContent: React.FC<Slide> = (props) => {
     const hasSubtext = Boolean(props.subtext && props.subtext.trim() !== "");
 
     const descripcionRenderizada = (isHovered && hasSubtext) 
-      ? props.titleParts.replace("<br>", " ") 
-      : props.titleParts;
+      ? props.title.replace("<br>", " ") 
+      : props.title;
 
     const Logo = () => (
       <Box 

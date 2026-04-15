@@ -1,5 +1,4 @@
 import { useRef } from 'react';
-import Box from "@mui/material/Box"
 import { Swiper as SwiperType } from 'swiper';
 
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -8,31 +7,32 @@ import { Autoplay, Navigation, Pagination } from 'swiper/modules';
 import HomeVideo from '../../../assets/home/home.mp4';
 import Home1 from '../../../assets/home/home1.jpg';
 import Home2 from '../../../assets/home/home2.jpg';
-import {LogoBlanco} from '../../../assets/svg';
 
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import './Hero.css';
-import Typography from '@mui/material/Typography';
-import Button from '@mui/material/Button';
 import { SlideMainContent } from '../../molecules/SlideMainContent/SlideMainContent';
-
 
 interface Slide {
   eyebrow: string;
-  titleParts: string; // [antes, destacado, después]
+  title: string;
   video?: string;
   image?: string;
   delay: number;
-  buttons: [{type: 'outlined' | 'contained', text: string, action: () => void, width?: number}];
+  buttons: {
+    type: 'outlined' | 'contained';
+    text: string;
+    action: () => void;
+    width?: number;
+  }[];
   subtext?: string;
 }
 
 const slides: Slide[] = [
   {
     eyebrow: 'Universidad GRG',
-    titleParts: `Desarrollamos <span style="color: #E8A020">líderes</span><br>para operar con<br>excelencia todos los días`,
+    title: `Desarrollamos <span style="color: #E8A020">líderes</span><br>para operar con<br>excelencia todos los días`,
     video: HomeVideo,
     delay: 8000,
     buttons: [
@@ -53,7 +53,7 @@ const slides: Slide[] = [
   },
   {
     eyebrow: 'Educación Continua',
-    titleParts: `Webinar "El uso de la IA en<br>el negocio restaurantero"`,
+    title: `Webinar "El uso de la IA en<br>el negocio restaurantero"`,
     image: Home1,
     delay: 4000,
     buttons: [
@@ -67,7 +67,7 @@ const slides: Slide[] = [
   },
   {
     eyebrow: 'Comunidad Escolar',
-    titleParts: `Graduación Diplomado en<br>inteligencia Artificial y<br>liderazgo y cultura digital`,
+    title: `Graduación Diplomado en<br>inteligencia Artificial y<br>liderazgo y cultura digital`,
     image: Home2,
     delay: 4000,
     buttons: [

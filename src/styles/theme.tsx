@@ -16,6 +16,22 @@ declare module '@mui/material/styles' {
     rojo100?: PaletteOptions['primary'];
     yellow50?: PaletteOptions['primary'];
   }
+
+  interface TypographyVariants {
+    body3: React.CSSProperties;
+  }
+
+  interface TypographyVariantsOptions {
+    body3?: React.CSSProperties;
+  }
+}
+
+declare module '@mui/material/Typography' {
+  interface TypographyPropsVariantOverrides {
+    body3: true;
+    body4: true;
+    body5: true;
+  }
 }
 
 const theme = createTheme({

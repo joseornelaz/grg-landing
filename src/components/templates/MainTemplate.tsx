@@ -1,7 +1,4 @@
-import Box from "@mui/material/Box"
 import { Outlet } from "react-router-dom"
-import Container from "@mui/material/Container"
-import Navbar from "../molecules/Navbar/Navbar"
 import Header from "../molecules/Header/Header"
 
 
