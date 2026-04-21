@@ -2,6 +2,7 @@ import Box from "@mui/material/Box";
 import HeroCarousel from "./Hero";
 import Marcas from "./Marcas";
 import CursosDestacados from "./CursosDestacados";
+import EjesInstitucionales from "./EjesInstitucionales";
 
 const Home: React.FC = () => {
     return(
@@ -14,6 +15,7 @@ const Home: React.FC = () => {
             <HeroCarousel />
             <Marcas />
             <CursosDestacados />
+            <EjesInstitucionales />
         </Box>
     );
 }
