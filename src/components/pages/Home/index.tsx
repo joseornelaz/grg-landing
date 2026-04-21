@@ -1,26 +1,19 @@
 import Box from "@mui/material/Box";
 import HeroCarousel from "./Hero";
+import Marcas from "./Marcas";
+import CursosDestacados from "./CursosDestacados";
 
 const Home: React.FC = () => {
     return(
-        // <Box 
-        //     component="section" 
-        //     sx={{
-        //         position: 'relative', minHeight: { xs: '100svh', md: '100vh' },
-        //         display: 'flex', flexDirection: 'column', justifyContent: 'center',
-        //         overflow: 'hidden', 
-        //         // bgcolor: '#0D0D0D',
-        //     }}
-        // >
-        //     <h1>Home Page</h1>
-        // </Box>
         <Box
             sx={{
-                position: 'relative', minHeight: { xs: '100svh', md: '100vh' },
+                position: 'relative',
                 bgcolor: '#0D0D0D'
             }}
         >
             <HeroCarousel />
+            <Marcas />
+            <CursosDestacados />
         </Box>
     );
 }

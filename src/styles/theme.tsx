@@ -214,26 +214,47 @@ const theme = createTheme({
       },
     },
     body1: {
-      fontWeight: 400,
-      fontSize: '0.875rem',    // 14px
-      lineHeight: 1.429,       // Ajustado para mejor legibilidad
+      fontWeight: 300,
+      fontSize: '1.25rem',       // 20px
+      lineHeight: 1.4,           // 28/20
       '@media (max-width:1366px)': {
-        fontSize: '0.8125rem', // 13px
-        lineHeight: 1.462,
+        fontSize: '1.125rem',    // 18px
+        lineHeight: 1.333,
       },
       '@media (max-width:1200px)': {
-        fontSize: '0.8125rem', // 13px
-        lineHeight: 1.462,
+        fontSize: '1.0625rem',   // 17px
+        lineHeight: 1.412,
       },
       '@media (max-width:900px)': {
-        fontSize: '0.875rem',  // 14px
+        fontSize: '1rem',        // 16px
         lineHeight: 1.5,
       },
       '@media (max-width:600px)': {
-        fontSize: '0.875rem',  // 14px (mantener legibilidad)
-        lineHeight: 1.5,
+        fontSize: '0.9375rem',   // 15px
+        lineHeight: 1.533,
       },
     },
+    // body1: {
+    //   fontWeight: 300,
+    //   fontSize: '0.875rem',    // 14px
+    //   lineHeight: 1.429,       // Ajustado para mejor legibilidad
+    //   '@media (max-width:1366px)': {
+    //     fontSize: '0.8125rem', // 13px
+    //     lineHeight: 1.462,
+    //   },
+    //   '@media (max-width:1200px)': {
+    //     fontSize: '0.8125rem', // 13px
+    //     lineHeight: 1.462,
+    //   },
+    //   '@media (max-width:900px)': {
+    //     fontSize: '0.875rem',  // 14px
+    //     lineHeight: 1.5,
+    //   },
+    //   '@media (max-width:600px)': {
+    //     fontSize: '0.875rem',  // 14px (mantener legibilidad)
+    //     lineHeight: 1.5,
+    //   },
+    // },
     body2: {
       fontWeight: 400,
       fontSize: '1rem',        // 16px
@@ -299,7 +320,7 @@ const theme = createTheme({
     },
   },
     components: {
-        MuiCssBaseline: {
+      MuiCssBaseline: {
         styleOverrides: `
             *, *::before, *::after { box-sizing: border-box; }
             html, body, #root {
@@ -310,7 +331,23 @@ const theme = createTheme({
                 overflow-x: hidden;
             }
         `,
+      },
+      MuiButton: {
+        styleOverrides: {
+          root: {
+            textTransform: 'none',
+            height: '74px',
+            borderRadius: '4px',
+            fontSize: 22,
+            color: '#fff',
+            paddingTop: '12px',
+            paddingRight: '40px',
+            paddingBottom: '12px',
+            paddingLeft: '40px',
+            width: 'fit-content',
+          },
         },
+      },
     },
 });
 
